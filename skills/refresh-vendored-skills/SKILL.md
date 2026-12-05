@@ -1,6 +1,6 @@
 ---
 name: refresh-vendored-skills
-description: Refresh the upstream skills vendored in the home dotfiles repository. Use when asked to update the selected Grafana, Honeycomb, Lightdash, or Awesome Copilot skills.
+description: Refresh the upstream skills vendored in the home dotfiles repository. Use when asked to update the selected Grafana, Lightdash, or Awesome Copilot skills.
 ---
 
 # Refresh vendored skills
@@ -13,9 +13,8 @@ Work from the home repository root. Read the upstream lockfiles and licenses in
   `npx --yes skills@1.7.4 add <upstream-url> --skill <names> --agent codex --copy --yes`.
 - Compare the scratch files with the maintained skill directories. Copy the
   intended changes and update the corresponding upstream lockfile and license.
-- Keep Grafana's flattened skill layout and relative links. Keep Honeycomb's EU
-  MCP endpoint in the Codex defaults. Replace plugin-root references with paths
-  relative to the file that uses them.
+- Keep Grafana's flattened skill layout and relative links. Replace plugin-root
+  references with paths relative to the file that uses them.
 - Check that Lightdash's `effective-dbt-sql` was imported. If the installer skips
   it because its upstream description is invalid YAML, copy it from the same
   revision and quote the description. Keep the bundled Lightdash JSON schemas as

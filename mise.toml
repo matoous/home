@@ -779,9 +779,9 @@ fi
 
 # Set up shell and agent integrations after tools are available.
 [tasks.bootstrap]
-run = ["fish -c 'fisher update'", "mise run codex:skills", "mise run rex:setup"]
+run = ["fish -c 'fisher update'", "mise run skills", "mise run rex:setup"]
 
-[tasks."codex:skills"]
+[tasks.skills]
 description = "Link shared skill directories into ~/.agents/skills"
 dir = "{{ vars.dotfiles_root }}"
 run = '''
@@ -817,7 +817,7 @@ fi
 [tasks."codex:setup"]
 description = "Restore Codex skills, plugins, and the Rex integration"
 dir = "{{ vars.dotfiles_root }}"
-depends = ["codex:skills", "rex:setup"]
+depends = ["skills", "rex:setup"]
 run = "mise run codex:plugins"
 
 [tasks."codex:config"]
@@ -840,6 +840,7 @@ depends = ["codex:config"]
 run = [
   "codex plugin marketplace add https://github.com/JetBrains/go-modern-guidelines.git",
   "codex plugin marketplace add https://github.com/incident-io/skills.git",
+  "codex plugin marketplace add https://github.com/honeycombio/agent-skill.git",
   "codex plugin marketplace add https://github.com/miroapp/miro-ai.git",
   '''
 set -eu

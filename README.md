@@ -68,7 +68,7 @@ mise -E embedded,beam lock --global --platform macos-arm64 --bump
 
 Run `mise run codex:setup` to link shared skills, install missing plugins, apply their preferences, and set up Rex for Codex when the Rex CLI is on PATH. On a new machine, use `codex login` and sign into any connected services you use.
 
-The shared skills live in [skills/](skills/). Bootstrap and `mise run codex:skills` link each directory directly under `~/.agents/skills/`. Edit the repository copies and invoke skills by name, such as `$swarm`. Vendored sources and licenses are recorded in [skills/.upstream/](skills/.upstream/).
+The shared skills live in [skills/](skills/). Bootstrap and `mise run skills` link each directory directly under `~/.agents/skills/`. Edit the repository copies and invoke skills by name, such as `$swarm`. Vendored sources and licenses are recorded in [skills/.upstream/](skills/.upstream/).
 
 Bootstrap also runs `mise run rex:setup`, which installs the skill and hooks using the Rex CLI. If you install Rex later, run that task once. The Rex Community MCP is configured in the shared Codex defaults and has its own sign-in.
 

@@ -4,6 +4,13 @@
 [plugins."incident-io@incident-io-skills"]
 enabled = true
 
+[plugins."honeycomb@honeycomb-plugins"]
+enabled = true
+
+# Use the standalone EU Honeycomb connection in config.toml.
+[plugins."honeycomb@honeycomb-plugins".mcp_servers.honeycomb]
+enabled = false
+
 [plugins."miro@miro-ai"]
 enabled = true
 
