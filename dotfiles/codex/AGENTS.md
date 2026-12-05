@@ -11,6 +11,7 @@
 
 # Evidence and scope
 
+- My personal Markdown notes live in `~/brain`. Use the `brain` skill to look up prior decisions, project context, meetings notes, discoveries, or recurring fixes.
 - Establish the source of truth from implementation, tests, dependencies, configuration, CI, and current documentation. For cross-repository research, use relevant local checkouts and connected GitHub or documentation sources.
 - Follow repository instructions and established patterns. Keep changes focused on the requested outcome.
 - Edit generators, schemas, or configuration sources and regenerate their outputs. Keep public API documentation focused on integrator behavior.
