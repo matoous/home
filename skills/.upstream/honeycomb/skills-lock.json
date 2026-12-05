@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "skills": {
+    "beeline-migration": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/beeline-migration/SKILL.md",
+      "computedHash": "441da283190e287829e17b7bd31ce321dd7d43178b8aea85be2f1a8c0fbc538d"
+    },
+    "create-honeycomb-board": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/create-honeycomb-board/SKILL.md",
+      "computedHash": "6d9477edbceb86c8bef8ee23c1c38c0fb5588e933d46e4e0f5a8239bde330cba"
+    },
+    "metrics-queries": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/metrics-queries/SKILL.md",
+      "computedHash": "9a7c67cadc3d9636ba0c45c390b3179a31c379ef9fcc50e0a85dd78d7f750eb7"
+    },
+    "observability-fundamentals": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/observability-fundamentals/SKILL.md",
+      "computedHash": "d5d13efd902b14b1667d010821dea9c03d902e48bb9498e4a2c5c4f42a206df6"
+    },
+    "otel-genai-instrumentation": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/otel-genai-instrumentation/SKILL.md",
+      "computedHash": "e41b2c673653810f63f81db59d0fcbf9f21f8d23c4d0070945e87fefbd1475a9"
+    },
+    "otel-instrumentation": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/otel-instrumentation/SKILL.md",
+      "computedHash": "ec1da30d418aac6b98a6ee98f38513e8cdbf87d7c353eb1c6da9d2280f931e45"
+    },
+    "otel-migration": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/otel-migration/SKILL.md",
+      "computedHash": "9f10720b69987ba18a503d7011abe3770443e4c65c078f113365993e265b5177"
+    },
+    "production-investigation": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/production-investigation/SKILL.md",
+      "computedHash": "eed4906947c312240563c2d0840c3090645d80f3b13e3bfcc7bacb31e3fa21f7"
+    },
+    "query-patterns": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/query-patterns/SKILL.md",
+      "computedHash": "dd04314aab088503acff3722790c3677aa2001fed3c25436d5cefbc7988fd82d"
+    },
+    "slos-and-triggers": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/slos-and-triggers/SKILL.md",
+      "computedHash": "94878e7aec1258eb1f622a189694b09217171c2d7baf286778570b5162ccb406"
+    },
+    "verify-recent-trace": {
+      "source": "honeycombio/agent-skill",
+      "ref": "bfeca3a3cb5418c5f0c65871522ec8caa389871d",
+      "sourceType": "github",
+      "skillPath": "honeycomb/skills/verify-recent-trace/SKILL.md",
+      "computedHash": "696ae6326e662e5684e2b30c26671f982f9b58bfb4f32b4054f272f819e09d26"
+    }
+  }
+}

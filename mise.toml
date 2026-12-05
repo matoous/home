@@ -779,7 +779,32 @@ fi
 
 # Set up shell and agent integrations after tools are available.
 [tasks.bootstrap]
-run = ["fish -c 'fisher update'", "mise run rex:setup"]
+run = ["fish -c 'fisher update'", "mise run codex:skills", "mise run rex:setup"]
+
+[tasks."codex:skills"]
+description = "Link shared skill directories into ~/.agents/skills"
+dir = "{{ vars.dotfiles_root }}"
+run = '''
+set -eu
+destination="$HOME/.agents/skills"
+mkdir -p "$destination"
+for skill in "$PWD"/skills/*; do
+  [ -f "$skill/SKILL.md" ] || continue
+  target="$destination/${skill##*/}"
+  if [ -L "$target" ] && [ "$(readlink "$target")" = "$skill" ]; then
+    continue
+  fi
+  if [ -e "$target" ] || [ -L "$target" ]; then
+    printf 'Skill already exists at %s\n' "$target" >&2
+    exit 1
+  fi
+done
+for skill in "$PWD"/skills/*; do
+  [ -f "$skill/SKILL.md" ] || continue
+  target="$destination/${skill##*/}"
+  [ -L "$target" ] || ln -s "$skill" "$target"
+done
+'''
 
 [tasks."rex:setup"]
 description = "Install the Rex CLI skill and hooks for Codex"
@@ -790,9 +815,9 @@ fi
 '''
 
 [tasks."codex:setup"]
-description = "Restore Codex plugins and the Rex integration"
+description = "Restore Codex skills, plugins, and the Rex integration"
 dir = "{{ vars.dotfiles_root }}"
-depends = ["rex:setup"]
+depends = ["codex:skills", "rex:setup"]
 run = "mise run codex:plugins"
 
 [tasks."codex:config"]
@@ -813,13 +838,6 @@ description = "Restore missing Codex plugins and their enabled/disabled preferen
 dir = "{{ vars.dotfiles_root }}"
 depends = ["codex:config"]
 run = [
-  '''
-set -eu
-marketplaces=$(codex plugin marketplace list --json)
-if ! printf '%s\n' "$marketplaces" | jq -e '.marketplaces | any(.name == "son-of-anton")' >/dev/null; then
-  codex plugin marketplace add https://github.com/matoous/son-of-anton.git
-fi
-''',
   "codex plugin marketplace add https://github.com/JetBrains/go-modern-guidelines.git",
   "codex plugin marketplace add https://github.com/incident-io/skills.git",
   "codex plugin marketplace add https://github.com/miroapp/miro-ai.git",

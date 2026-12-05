@@ -1,9 +1,6 @@
 # Desired installed Codex plugins. Account connections and caches stay local.
 # Runtime marketplaces are discovered by Codex; their temporary paths are not tracked.
 
-[plugins."son-of-anton@son-of-anton"]
-enabled = true
-
 [plugins."incident-io@incident-io-skills"]
 enabled = true
 

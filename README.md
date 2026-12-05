@@ -66,7 +66,9 @@ mise -E embedded,beam lock --global --platform macos-arm64 --bump
 - Mise merges portable defaults from `dotfiles/codex/config.toml`, plugin preferences from `dotfiles/codex/plugins.toml`, and the private work overlay when configured. Run `mise run codex:config` to reapply those settings to the writable `~/.codex/config.toml` (mode `0600`). Edit tracked values in their source files. Keep account credentials, project trust, and machine-local settings out of Git.
 - Helix and Mitos runtime links for source builds belong in the local config directories. pgcli credentials and history stay local as well.
 
-Run `mise run codex:setup` to install missing plugins, apply their preferences, and set up Rex for Codex when the Rex CLI is on PATH. The [son-of-anton](https://github.com/matoous/son-of-anton) marketplace supplies the shared skills. On a new machine, use `codex login` and sign into any connected services you use.
+Run `mise run codex:setup` to link shared skills, install missing plugins, apply their preferences, and set up Rex for Codex when the Rex CLI is on PATH. On a new machine, use `codex login` and sign into any connected services you use.
+
+The shared skills live in [skills/](skills/). Bootstrap and `mise run codex:skills` link each directory directly under `~/.agents/skills/`. Edit the repository copies and invoke skills by name, such as `$swarm`. Vendored sources and licenses are recorded in [skills/.upstream/](skills/.upstream/).
 
 Bootstrap also runs `mise run rex:setup`, which installs the skill and hooks using the Rex CLI. If you install Rex later, run that task once. The Rex Community MCP is configured in the shared Codex defaults and has its own sign-in.
 

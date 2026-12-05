@@ -127,6 +127,9 @@ url = "https://www.superlogical.com/rex/community-mcp"
 ["mcp_servers".atlassian]
 url = "https://mcp.atlassian.com/v2/mcp"
 
+["mcp_servers"."optimizely"]
+url = "https://exp.mcp.opal.optimizely.com/mcp"
+
 ["desktop"]
 "followUpQueueMode" = "queue"
 "dock-icon-preference" = "app-default"

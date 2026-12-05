@@ -1,0 +1,4 @@
+interface:
+  display_name: "RFC Editor"
+  short_description: "Search and download published RFCs"
+  default_prompt: "Use $rfc-editor to find a published RFC and retrieve it as plaintext or Markdown."
