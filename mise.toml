@@ -81,6 +81,15 @@ dotfiles_root = "{{ config_source | canonicalize | dirname }}"
 # https://github.com/cloudflare/cloudflared
 "cloudflared" = "latest"
 
+# Cursor Agent CLI. Keep its bundled runtime off PATH.
+# https://cursor.com/docs/cli/installation
+"cursor-agent" = { version = "latest", bin_path = "bin", postinstall = '''
+cd "$MISE_TOOL_INSTALL_PATH" &&
+mkdir -p bin &&
+ln -sfn ../dist-package/cursor-agent bin/cursor-agent &&
+ln -sfn cursor-agent bin/agent
+''' }
+
 # Configuration policy testing.
 # https://www.conftest.dev/
 "conftest" = "latest"
@@ -673,6 +682,18 @@ fi
 # https://chatgpt.com/download/
 "brew-cask:chatgpt" = { os = "macos", appdir = "~/Applications" }
 
+# Claude desktop app.
+# https://claude.com/download
+"brew-cask:claude" = { os = "macos", appdir = "~/Applications" }
+
+# Claude Code CLI.
+# https://code.claude.com/docs/en/setup
+"brew-cask:claude-code@latest" = { os = "macos" }
+
+# Cursor desktop editor.
+# https://www.cursor.com/
+"brew-cask:cursor" = { os = "macos", appdir = "~/Applications" }
+
 # BenQ monitor controls.
 # https://www.benq.com/en-us/monitor/software/display-pilot-2.html
 "brew-cask:display-pilot" = { os = "macos", appdir = "~/Applications" }
@@ -696,6 +717,10 @@ fi
 # Menu bar organizer.
 # https://icemenubar.app/
 "brew-cask:jordanbaird-ice" = "latest"
+
+# Ladybird web browser.
+# https://ladybird.org/
+"brew-cask:ladybird" = { os = "macos/arm64", appdir = "~/Applications" }
 
 # External monitor brightness and volume controls.
 # https://github.com/MonitorControl/MonitorControl

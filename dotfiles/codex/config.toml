@@ -70,7 +70,13 @@ enabled = true
 enabled = true
 
 ["tui"]
-"status_line" = ["context-remaining", "git-branch", "model-name", "used-tokens"]
+"status_line" = [
+  "git-branch",
+  "pull-request-number",
+  "model-with-reasoning",
+  "context-remaining",
+  "estimated-thread-cost",
+]
 "pet" = "disabled"
 "screen_reader_detection_done" = true
 "session_picker_view" = "dense"
@@ -80,6 +86,42 @@ enabled = true
 
 ["tui".model_availability_nux]
 "gpt-6.1-sol" = 4
+
+["tui".presets.1]
+label = "Rebase, address review, push"
+input = """
+Update the current GitHub PR. Confirm its head and base, fetch both, and record the remote head SHA before rewriting. Stop if the remote has commits outside the local branch. Rebase onto the latest PR base in an isolated worktree. Read the unresolved review threads, verify each against the code, and make focused fixes for valid findings. Preserve unrelated work and keep review threads open. Verify the rebase with ancestry, range-diff, and a whitespace check, then run focused checks and commit the fixes. Push only the PR head branch, using an exact force-with-lease against the recorded remote SHA if history changed. Verify the published SHA and report the disposition of each review finding, local checks, and current hosted CI status.
+"""
+
+["tui".presets.2]
+label = "Rebase locally"
+input = """
+Rebase the current feature branch onto the latest PR base, or the remote default branch when there is no PR. Fetch first, inspect any stacked commits before choosing what to replay, and preserve staged, unstaged, and untracked work. Use an isolated worktree if needed to protect the primary checkout. Verify ancestry, range-diff, and whitespace, run focused checks, and report the resulting branch tip and any conflicts resolved. Keep the rebase local.
+"""
+
+["tui".presets.3]
+label = "Address review locally"
+input = """
+Find the current GitHub PR and read its unresolved review threads. Verify each finding against the current code and tests. Make focused fixes for valid findings, preserve unrelated work, and run targeted checks. Summarize each thread with what changed or why it remains open. Leave the fixes unstaged and keep GitHub comments and thread status untouched.
+"""
+
+["tui".presets.4]
+label = "Diagnose failing CI"
+input = """
+Inspect the latest failing CI run for the current PR or branch. Trace the first actionable error to the workflow, pinned toolchain, code, or configuration. Reproduce it locally where practical and compare with the base to distinguish branch regressions from baseline failures and infrastructure issues. Fix confirmed branch regressions with a focused patch and run the relevant checks. Report hosted CI and local results separately. Leave fixes local and unstaged.
+"""
+
+["tui".presets.5]
+label = "Review local changes"
+input = """
+Review the staged and unstaged changes and any relevant new files in this checkout. Trace the affected callers, run focused checks where useful, and lead with actionable bugs, regressions, or missing coverage with file and line references. Call out assumptions and validation gaps. Keep the working tree and index as they are.
+"""
+
+["tui".presets.6]
+label = "Audit branches and worktrees"
+input = """
+Inventory local branches and worktrees against current remote refs and GitHub PR status. Check merged content, including squash or rebase merges, and inspect tracked, untracked, and ignored files in candidate worktrees. Report verified cleanup candidates, local branches without PRs, and anything that needs investigation. Keep branches and worktrees intact.
+"""
 
 ["mcp_servers"]
 

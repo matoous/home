@@ -3,48 +3,46 @@
 lockfile_version = 3
 
 [[tools.age]]
-version = "1.3.2"
+version = "1.4.0"
 backend = "aqua:FiloSottile/age"
 specifiers = ["latest"]
 
 [tools.age."platforms.macos-arm64"]
-checksum = "sha256:e2020b073c44f692685a24d6abc378817eb81ffaaf49fd0531ef8565f767f2f5"
-url = "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/535541897"
+checksum = "sha256:4df1e454ac5385da12332df159e74c1c834cd59aac80dc084d0dcac3a9ce4876"
+url = "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/817765288"
 provenance = "github-attestations"
 
 [[tools.agent-browser]]
-version = "0.43.0"
+version = "0.45.0"
 backend = "aqua:vercel-labs/agent-browser"
 specifiers = ["latest"]
 
 [tools.agent-browser."platforms.macos-arm64"]
-checksum = "sha256:05338a8eeddf0b3f9ebf0c87a6c21aedc10685608c68618e1a8483c43eae9c3f"
-checksum_source = "mise-versions"
-url = "https://github.com/vercel-labs/agent-browser/releases/download/v0.43.0/agent-browser-darwin-arm64"
-url_api = "https://api.github.com/repos/vercel-labs/agent-browser/releases/assets/741434881"
+checksum = "sha256:bdd665cddefcc61488e0ffe383d7aee33d47b7a6b5b36dc75ae10d1e827826f7"
+url = "https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-darwin-arm64"
+url_api = "https://api.github.com/repos/vercel-labs/agent-browser/releases/assets/793079824"
 
 [[tools.argocd]]
-version = "3.6.1"
+version = "3.6.4"
 backend = "aqua:argoproj/argo-cd"
 specifiers = ["latest"]
 
 [tools.argocd."platforms.macos-arm64"]
-checksum = "sha256:2e4a88082bfcb25dd56369ed9fe807d941ce1d916efb5a080eea6ac00347dfdf"
-checksum_source = "mise-versions"
-url = "https://github.com/argoproj/argo-cd/releases/download/v3.6.1/argocd-darwin-arm64"
-url_api = "https://api.github.com/repos/argoproj/argo-cd/releases/assets/709773168"
+checksum = "sha256:775f85e403a5081f1b78d4e46970d40e61a5566255aba201634a1ad86ce921e0"
+url = "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-darwin-arm64"
+url_api = "https://api.github.com/repos/argoproj/argo-cd/releases/assets/820308663"
 
 [[tools.ast-grep]]
-version = "0.51.2"
+version = "0.51.3"
 backend = "aqua:ast-grep/ast-grep"
 specifiers = ["latest"]
 
 [tools.ast-grep."platforms.macos-arm64"]
-checksum = "sha256:ea4f4082d25e5f8e0450add6fd488dd008a373c90483cc2031759c8431f1dcfb"
+checksum = "sha256:7954eab1e2803d1485f263377be7f359db6d3915312b5d773cd575eb009330b1"
 checksum_source = "mise-versions"
-url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.2/app-aarch64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/ast-grep/ast-grep/releases/assets/734229272"
+url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/ast-grep/ast-grep/releases/assets/753396910"
 
 [[tools.aws-iam-authenticator]]
 version = "0.7.24"
@@ -57,24 +55,24 @@ url = "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/downloa
 url_api = "https://api.github.com/repos/kubernetes-sigs/aws-iam-authenticator/releases/assets/670340482"
 
 [[tools.bat]]
-version = "0.26.1"
+version = "0.27.0"
 backend = "aqua:sharkdp/bat"
 specifiers = ["latest"]
 
 [tools.bat."platforms.macos-arm64"]
-checksum = "sha256:e30beff26779c9bf60bb541e1d79046250cb74378f2757f8eb250afddb19e114"
-url = "https://github.com/sharkdp/bat/releases/download/v0.26.1/bat-v0.26.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/323548442"
+checksum = "sha256:3bd50d70e1a2c52c57b4ffaaee3113595ec970604bf1b4e2e0992e3e1752c23b"
+url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803663887"
 
 [[tools.biome]]
-version = "2.6.7"
+version = "2.6.10"
 backend = "aqua:biomejs/biome"
 specifiers = ["latest"]
 
 [tools.biome."platforms.macos-arm64"]
-checksum = "sha256:5ea2cd7d212b10132ee960ce480fc33aab761d0d6b658a1112c36c2657ed0957"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.7/biome-darwin-arm64"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/737014629"
+checksum = "sha256:2021b7210f3c6325b815ad53b2dbc6a51cad3938780968b938e992039abe24a4"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-darwin-arm64"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/826454446"
 provenance = "github-attestations"
 
 [[tools.bttf]]
@@ -97,14 +95,14 @@ url_api = "https://api.github.com/repos/bufbuild/buf/releases/assets/664187486"
 provenance = "minisign"
 
 [[tools.cargo-binstall]]
-version = "1.27.0"
+version = "1.29.0"
 backend = "aqua:cargo-bins/cargo-binstall"
 specifiers = ["latest"]
 
 [tools.cargo-binstall."platforms.macos-arm64"]
-checksum = "sha256:69cfe1156ad39e91f4e6802db1ce1e2f02ac926452d6c20fd14a328c68f676c8"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.27.0/cargo-binstall-aarch64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/734983777"
+checksum = "sha256:f33afe9a60170a0c8771a72c1d007ec7893ac16fccf938ed876d2b132f6dbd2a"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.29.0/cargo-binstall-aarch64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/804262986"
 provenance = "github-attestations"
 
 [[tools."cargo:amber"]]
@@ -123,7 +121,7 @@ backend = "cargo:cargo-bloat"
 specifiers = ["latest"]
 
 [[tools."cargo:cargo-deny"]]
-version = "0.20.2"
+version = "0.22.3"
 backend = "cargo:cargo-deny"
 specifiers = ["latest"]
 
@@ -133,7 +131,7 @@ backend = "cargo:cargo-edit"
 specifiers = ["latest"]
 
 [[tools."cargo:cargo-outdated"]]
-version = "0.19.0"
+version = "0.20.0"
 backend = "cargo:cargo-outdated"
 specifiers = ["latest"]
 
@@ -148,7 +146,7 @@ backend = "cargo:cargo-unused-features"
 specifiers = ["latest"]
 
 [[tools."cargo:cargo-update"]]
-version = "22.1.1"
+version = "22.1.5"
 backend = "cargo:cargo-update"
 specifiers = ["latest"]
 
@@ -173,31 +171,29 @@ backend = "cargo:mdbook"
 specifiers = ["latest"]
 
 [[tools."cargo:rumdl"]]
-version = "0.3.4"
+version = "0.3.10"
 backend = "cargo:rumdl"
 specifiers = ["latest"]
 
 [[tools.cloudflared]]
-version = "2026.11.0"
+version = "2026.11.2"
 backend = "aqua:cloudflare/cloudflared"
 specifiers = ["latest"]
 
 [tools.cloudflared."platforms.macos-arm64"]
-checksum = "sha256:8c2f90277ef06a6080bb40b964d33f09f1188102f8798f2e344174b6cf41accf"
-checksum_source = "mise-versions"
-url = "https://github.com/cloudflare/cloudflared/releases/download/2026.11.0/cloudflared-darwin-arm64.tgz"
-url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/739392999"
+checksum = "sha256:f6d58eeec91ad1ec5fd1f7e4a587303772929b2625be5d24068033851c36ff55"
+url = "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-darwin-arm64.tgz"
+url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/783002354"
 
 [[tools.codex]]
-version = "0.167.2"
+version = "0.173.0"
 backend = "aqua:openai/codex"
 specifiers = ["latest"]
 
 [tools.codex."platforms.macos-arm64"]
-checksum = "sha256:e791290651bce41938fb160b5de2bd9ff8bcf3401ca3e236c73f485fca4be1bb"
-checksum_source = "mise-versions"
-url = "https://github.com/openai/codex/releases/download/rust-v0.167.2/codex-package-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/openai/codex/releases/assets/737163825"
+checksum = "sha256:128aac3bc103ec9bceb98245b3354d3feb064291d80ee4895753b9174ef6e13c"
+url = "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/openai/codex/releases/assets/820215274"
 
 [[tools.conftest]]
 version = "0.71.1"
@@ -210,15 +206,27 @@ url = "https://github.com/open-policy-agent/conftest/releases/download/v0.71.1/c
 url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/614476647"
 provenance = "github-attestations"
 
+[[tools.cursor-agent]]
+version = "2026.12.02-8b70b6c"
+backend = "http:cursor-agent"
+specifiers = ["latest"]
+
+[tools.cursor-agent.options]
+strip_components = "0"
+
+[tools.cursor-agent."platforms.macos-arm64"]
+checksum = "blake3:27b69b6e3ee9d63cab09cd6436fe38ca568c32a101e432711e5f901fdcb73f4a"
+url = "https://downloads.cursor.com/lab/2026.12.02-8b70b6c/darwin/arm64/agent-cli-package.tar.gz"
+
 [[tools.delta]]
-version = "0.20.1"
+version = "0.23.0"
 backend = "aqua:dandavison/delta"
 specifiers = ["latest"]
 
 [tools.delta."platforms.macos-arm64"]
-checksum = "sha256:bc1839cea69288d4673a24faffbb825d408ca907e0f7d33b1678c9e6cdd5e58e"
-url = "https://github.com/dandavison/delta/releases/download/0.20.1/delta-0.20.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/610498923"
+checksum = "sha256:59d7c09bf77d0e7c16de6a763401192a0fb21d72f76d037caa75493fbbfa751e"
+url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/805655133"
 
 [[tools.direnv]]
 version = "2.38.2"
@@ -363,26 +371,25 @@ url = "https://github.com/nametake/golangci-lint-langserver/releases/download/v0
 url_api = "https://api.github.com/repos/nametake/golangci-lint-langserver/releases/assets/360564693"
 
 [[tools.goreleaser]]
-version = "2.20.2"
+version = "2.20.3"
 backend = "aqua:goreleaser/goreleaser"
 specifiers = ["latest"]
 
 [tools.goreleaser."platforms.macos-arm64"]
-checksum = "sha256:cfe608963d9b00656da24bf356c0a067e2e92ce99710be4ac19e418a3a695ec3"
-url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.2/goreleaser_Darwin_all.tar.gz"
-url_api = "https://api.github.com/repos/goreleaser/goreleaser/releases/assets/739708845"
+checksum = "sha256:e2c896685fcdb3ec255ce30e86ab073d56f3c02eb539061e749e98d9be1fc2b6"
+url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Darwin_all.tar.gz"
+url_api = "https://api.github.com/repos/goreleaser/goreleaser/releases/assets/770449537"
 provenance = "github-attestations"
 
 [[tools.gradle]]
-version = "9.9.1"
+version = "9.9.3"
 backend = "aqua:gradle/gradle-distributions"
 specifiers = ["latest"]
 
 [tools.gradle."platforms.macos-arm64"]
-checksum = "sha256:d8a18a7a841dd5df825d35a685fad6f2d7f12ac0c280e57b67c27b4a520ba228"
-checksum_source = "mise-versions"
-url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.1/gradle-9.9.1-bin.zip"
-url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/732145113"
+checksum = "sha256:4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b"
+url = "https://github.com/gradle/gradle-distributions/releases/download/v9.9.3/gradle-9.9.3-bin.zip"
+url_api = "https://api.github.com/repos/gradle/gradle-distributions/releases/assets/800784930"
 
 [[tools.granted]]
 version = "0.38.0"
@@ -405,48 +412,48 @@ url = "https://github.com/fullstorydev/grpcurl/releases/download/v1.9.4/grpcurl_
 url_api = "https://api.github.com/repos/fullstorydev/grpcurl/releases/assets/538422750"
 
 [[tools.harper-cli]]
-version = "3.1.0"
+version = "3.3.0"
 backend = "aqua:Automattic/harper/harper-cli"
 specifiers = ["latest"]
 
 [tools.harper-cli."platforms.macos-arm64"]
-checksum = "sha256:3551a6e32cf1c875264763394b8880291c5b269647888e47466a2d38be8c3a8c"
+checksum = "sha256:4f6ac66c5502debd526fb2217686eef506e361ee92e568f7676617f976b7d0a4"
 checksum_source = "mise-versions"
-url = "https://github.com/Automattic/harper/releases/download/v3.1.0/harper-cli-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Automattic/harper/releases/assets/718625554"
+url = "https://github.com/Automattic/harper/releases/download/v3.3.0/harper-cli-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Automattic/harper/releases/assets/765319705"
 
 [[tools.harper-ls]]
-version = "3.1.0"
+version = "3.3.0"
 backend = "aqua:Automattic/harper/harper-ls"
 specifiers = ["latest"]
 
 [tools.harper-ls."platforms.macos-arm64"]
-checksum = "sha256:8b7af69862e4546cb94844e0b324eb23858bafa1f07a818440b00a76c1eef8ac"
+checksum = "sha256:bd640c5a1e80f61e602b9cde6c40d29612ce791528ae5081fbfd80a57308cd9f"
 checksum_source = "mise-versions"
-url = "https://github.com/Automattic/harper/releases/download/v3.1.0/harper-ls-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Automattic/harper/releases/assets/718630623"
+url = "https://github.com/Automattic/harper/releases/download/v3.3.0/harper-ls-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Automattic/harper/releases/assets/765322591"
 
 [[tools.helm]]
-version = "4.3.1"
+version = "4.3.2"
 backend = "aqua:helm/helm"
 specifiers = ["latest"]
 
 [tools.helm."platforms.macos-arm64"]
-checksum = "sha256:6b4e61c8cd27d99e5a801e63ff25dd5c70b36875c2cd659d3e9ce6b76fc23198"
-url = "https://get.helm.sh/helm-v4.3.1-darwin-arm64.tar.gz"
+checksum = "sha256:6f3421de3a8cc2ac578c8cfb33b8edde290dde2871bc1bab12e24f2e5caeaa90"
+url = "https://get.helm.sh/helm-v4.3.2-darwin-arm64.tar.gz"
 
 [[tools.hugo]]
-version = "0.169.0"
+version = "0.171.0"
 backend = "aqua:gohugoio/hugo"
 specifiers = ["latest"]
 
 [tools.hugo."platforms.macos-arm64"]
-checksum = "sha256:9b1170c439b5444e31d4731dd0071fc2b380b8d58050e6cdae80e3e179b4bf52"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.169.0/hugo_0.169.0_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/682125236"
+checksum = "sha256:432d5077cbc728e003b0b129aa4b36dc5ed6d1dff5649701ffaac2ba474e869a"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_0.171.0_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/813078723"
 
 [[tools.java]]
-version = "27.0.1+1"
+version = "27.0.1.1+4"
 backend = "core:java"
 specifiers = ["latest"]
 
@@ -454,8 +461,8 @@ specifiers = ["latest"]
 shorthand_vendor = "temurin"
 
 [tools.java."platforms.macos-arm64"]
-checksum = "sha256:c2619cb73ff1d296edd0644d92ae8ed94039bc1bdd43282398835b7f88134fb6"
-url = "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-jdk_aarch64_mac_hotspot_27.0.1.0.2_1.tar.gz"
+checksum = "sha256:bd5ff11de5e247372e8b27df700938bd02fe8fe81e24cd297e1daeb027d3151b"
+url = "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_aarch64_mac_hotspot_27.0.1.1_4.tar.gz"
 
 [[tools.jq]]
 version = "1.8.2"
@@ -509,13 +516,13 @@ url = "https://github.com/yannh/kubeconform/releases/download/v0.8.0/kubeconform
 url_api = "https://api.github.com/repos/yannh/kubeconform/releases/assets/438612680"
 
 [[tools.kubectl]]
-version = "1.37.2"
+version = "1.37.3"
 backend = "aqua:kubernetes/kubernetes/kubectl"
 specifiers = ["latest"]
 
 [tools.kubectl."platforms.macos-arm64"]
-checksum = "sha256:55701af0d51815ee335f240e48acf0959c3c23017ed3fa816e880c4a92bae581"
-url = "https://dl.k8s.io/v1.37.2/bin/darwin/arm64/kubectl"
+checksum = "sha256:7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8f27"
+url = "https://dl.k8s.io/v1.37.3/bin/darwin/arm64/kubectl"
 
 [[tools.kubectx]]
 version = "0.11.0"
@@ -558,13 +565,13 @@ url = "https://github.com/artempyanykh/marksman/releases/download/2026-02-08/mar
 url_api = "https://api.github.com/repos/artempyanykh/marksman/releases/assets/352747961"
 
 [[tools.maven]]
-version = "3.10.0"
+version = "3.10.2"
 backend = "aqua:apache/maven"
 specifiers = ["latest"]
 
 [tools.maven."platforms.macos-arm64"]
-checksum = "sha512:908b1501bfb420bf7c8affb855534a9c407fd6099367bfb9f2f2dcb8e9799102bffb84518cde74c679bd76870247c6528683abdd620581bffa90f95d92d175aa"
-url = "https://archive.apache.org/dist/maven/maven-3/3.10.0/binaries/apache-maven-3.10.0-bin.tar.gz"
+checksum = "sha512:57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119"
+url = "https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz"
 
 [[tools.minisign]]
 version = "0.12"
@@ -588,7 +595,7 @@ url = "https://github.com/FiloSottile/mkcert/releases/download/v1.4.4/mkcert-v1.
 url_api = "https://api.github.com/repos/FiloSottile/mkcert/releases/assets/63709954"
 
 [[tools.mole]]
-version = "1.71.0"
+version = "1.75.0"
 backend = "github:tw93/Mole"
 specifiers = ["latest"]
 
@@ -598,24 +605,24 @@ url = "https://github.com/tw93/Mole/archive/refs/tags/V{{ version }}.tar.gz"
 version_prefix = "V"
 
 [tools.mole."platforms.macos-arm64"]
-checksum = "sha256:72a1487d530eeddf65e9d401af59b991c494020d4de1a86c514f28da78922f46"
-url = "https://github.com/tw93/Mole/archive/refs/tags/V1.71.0.tar.gz"
-url_api = "https://github.com/tw93/Mole/archive/refs/tags/V1.71.0.tar.gz"
+checksum = "blake3:14ca07ab650f94fbcd44b35687b8f67c824267d603d42036031fa374ad08a68c"
+url = "https://github.com/tw93/Mole/archive/refs/tags/V1.75.0.tar.gz"
+url_api = "https://github.com/tw93/Mole/archive/refs/tags/V1.75.0.tar.gz"
 
 [[tools.mole."platforms.macos-arm64".additional_artifacts]]
-checksum = "sha256:bbd4e2b0421c6380185d5d264618e7b51c953c87a496020bc5fdbb42f814588e"
-url = "https://github.com/tw93/Mole/releases/download/V1.71.0/binaries-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/tw93/Mole/releases/assets/731650525"
+checksum = "sha256:d1f1dc554a6e525cecf1eb0f7d41be7559a4b827b7bd698eb4dc758c9d356b39"
+url = "https://github.com/tw93/Mole/releases/download/V1.75.0/binaries-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/tw93/Mole/releases/assets/800254972"
 provenance = "github-attestations"
 
 [[tools.node]]
-version = "24.22.3"
+version = "24.23.0"
 backend = "core:node"
 specifiers = ["24"]
 
 [tools.node."platforms.macos-arm64"]
-checksum = "sha256:ff6e17d4874b76d272212b908cc020d6e815fba5a6c7eaaa06add725840307fd"
-url = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-darwin-arm64.tar.gz"
+checksum = "sha256:fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6"
+url = "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz"
 
 [[tools."npm:@astrojs/language-server"]]
 version = "2.17.3"
@@ -624,8 +631,8 @@ backend = "npm:@astrojs/language-server"
 specifiers = ["latest"]
 
 [[tools."npm:@github/copilot"]]
-version = "1.0.110"
-aube = { path = ".mise/locks/npm-github-copilot/1.0.110", digest = "sha256:95ec2a67ad75e755a58c4321783b285706a60dba31b097139380957a1070fd1a" }
+version = "1.0.119"
+aube = { path = ".mise/locks/npm-github-copilot/1.0.119", digest = "sha256:f47def42f087d590acfff709d36d834724c5a77d6a716ce6a3440878bb0647da" }
 backend = "npm:@github/copilot"
 specifiers = ["latest"]
 
@@ -636,14 +643,14 @@ backend = "npm:bash-language-server"
 specifiers = ["latest"]
 
 [[tools."npm:nx"]]
-version = "24.0.6"
-aube = { path = ".mise/locks/npm-nx/24.0.6", digest = "sha256:2696d3bb94d0e7401f28998c8808c98c016b43a3448b653e95f747985ac0ff3e" }
+version = "24.1.0"
+aube = { path = ".mise/locks/npm-nx/24.1.0", digest = "sha256:33e9006a80cde1a5663538698cdc70be92ff381c05bea834f6ae22a271938f5b" }
 backend = "npm:nx"
 specifiers = ["latest"]
 
 [[tools."npm:pnpm"]]
-version = "12.18.0"
-aube = { path = ".mise/locks/npm-pnpm/12.18.0", digest = "sha256:ec908cb943a36b42d32383ddc5f41287d3c1bca33cb123d238e46da41e36ef93" }
+version = "12.26.0"
+aube = { path = ".mise/locks/npm-pnpm/12.26.0", digest = "sha256:7be1eac0179874c1306bc0c02df97252cc0527278b776ae99fbdb1f1c7dc2f9d" }
 backend = "npm:pnpm"
 specifiers = ["latest"]
 
@@ -684,14 +691,15 @@ backend = "npm:yaml-language-server"
 specifiers = ["latest"]
 
 [[tools.oha]]
-version = "1.16.0"
+version = "1.17.0"
 backend = "aqua:hatoo/oha"
 specifiers = ["latest"]
 
 [tools.oha."platforms.macos-arm64"]
-checksum = "sha256:5ecbfc5233e3f1d30384e142a9a8dd7ebf9d3298ab22476fabac44a8f2117e08"
-url = "https://github.com/hatoo/oha/releases/download/v1.16.0/oha-macos-amd64"
-url_api = "https://api.github.com/repos/hatoo/oha/releases/assets/526038582"
+checksum = "sha256:c372c87b3273d60aeeb0516f026672bdbcf234638e06ce43a752142c54651ca3"
+checksum_source = "mise-versions"
+url = "https://github.com/hatoo/oha/releases/download/v1.17.0/oha-macos-amd64"
+url_api = "https://api.github.com/repos/hatoo/oha/releases/assets/746742758"
 
 [[tools.oxipng]]
 version = "10.2.1"
@@ -715,10 +723,10 @@ url_api = "https://api.github.com/repos/jgm/pandoc/releases/assets/738063061"
 provenance = "github-attestations"
 
 [[tools."pypi:ty"]]
-version = "0.0.102"
+version = "1.1.0"
 backend = "pypi:ty"
 specifiers = ["latest"]
-uv = { path = ".mise/locks/pypi-ty/0.0.102", digest = "sha256:4f80ee0c6710b6424506ad3bffaa8edfb65fc0dadeab9caf45da0c1823ab2525" }
+uv = { path = ".mise/locks/pypi-ty/1.1.0", digest = "sha256:20e41980ce5fce5cfce27287a237c71e3202fd5b36e343ad1155a3be829f64ac" }
 
 [[tools.python]]
 version = "3.15.2"
@@ -742,34 +750,24 @@ url = "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0
 url_api = "https://api.github.com/repos/rclone/rclone/releases/assets/717771561"
 
 [[tools.release-plz]]
-version = "0.4.3"
+version = "0.5.0"
 backend = "aqua:release-plz/release-plz"
 specifiers = ["latest"]
 
 [tools.release-plz."platforms.macos-arm64"]
-checksum = "sha256:b2c6e636199c7fa9dae8838fbebb49cb99933908eb7dd67f25ec831bb38e1c52"
-checksum_source = "mise-versions"
-url = "https://github.com/release-plz/release-plz/releases/download/release-plz-v0.4.3/release-plz-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/release-plz/release-plz/releases/assets/701217491"
+checksum = "sha256:3100c8bd6790ca95dec730e9282fb76e73d53fa152754cd172dd8a354413c613"
+url = "https://github.com/release-plz/release-plz/releases/download/release-plz-v0.5.0/release-plz-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/release-plz/release-plz/releases/assets/826957658"
 
 [[tools.ripgrep]]
-version = "15.2.0"
+version = "16.0.0"
 backend = "aqua:BurntSushi/ripgrep"
 specifiers = ["latest"]
 
 [tools.ripgrep."platforms.macos-arm64"]
-checksum = "sha256:3750b2e93f37e0c692657da574d7019a101c0084da05a790c83fd335bad973e4"
-url = "https://github.com/BurntSushi/ripgrep/releases/download/15.2.0/ripgrep-15.2.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/478118851"
-
-[[tools.rust]]
-version = "1.85.0"
-backend = "core:rust"
-specifiers = ["1.85.0"]
-
-[tools.rust.options]
-components = "clippy,rustfmt"
-profile = "minimal"
+checksum = "sha256:5a145656d5067144001bfce6648767fd3254599aa736f1ffdb7fb907760b8ca1"
+url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739338"
 
 [[tools.rust]]
 version = "stable"
@@ -777,15 +775,14 @@ backend = "core:rust"
 specifiers = ["stable"]
 
 [[tools.sofka]]
-version = "0.35.1"
+version = "0.41.0"
 backend = "aqua:nklmilojevic/sofka"
 specifiers = ["latest"]
 
 [tools.sofka."platforms.macos-arm64"]
-checksum = "sha256:6b51127bb918b32d6abc9aed940c2ffcf99e595c173fd48f432ec3591647c5c1"
-checksum_source = "mise-versions"
-url = "https://github.com/nklmilojevic/sofka/releases/download/v0.35.1/sofka-v0.35.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/nklmilojevic/sofka/releases/assets/732858207"
+checksum = "sha256:b41c583d29c991695e2eed2cf6a994c5627ba615a42edb81583472efabc57099"
+url = "https://github.com/nklmilojevic/sofka/releases/download/v0.41.0/sofka-v0.41.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/nklmilojevic/sofka/releases/assets/810329271"
 
 [[tools.starship]]
 version = "1.27.0"
@@ -839,13 +836,13 @@ url = "https://github.com/tamasfe/taplo/releases/download/0.10.0/taplo-darwin-aa
 url_api = "https://api.github.com/repos/tamasfe/taplo/releases/assets/257323110"
 
 [[tools.terraform]]
-version = "1.17.2"
+version = "1.17.3"
 backend = "aqua:hashicorp/terraform"
 specifiers = ["latest"]
 
 [tools.terraform."platforms.macos-arm64"]
-checksum = "sha256:da0c7ef278a911347862758e7573a5907365e66485c2637cf5c217c5e227992e"
-url = "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_darwin_arm64.zip"
+checksum = "sha256:1ec818694f4905a016f34daf131ea6e8a058d1c8fb031eca3b63a19d1f22d184"
+url = "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_darwin_arm64.zip"
 
 [[tools.tflint]]
 version = "0.66.0"
@@ -874,34 +871,35 @@ url = "https://github.com/typst/typst/releases/download/v0.15.1/typst-aarch64-ap
 url_api = "https://api.github.com/repos/typst/typst/releases/assets/480299147"
 
 [[tools.typstyle]]
-version = "0.15.2"
+version = "0.15.3"
 backend = "aqua:typstyle-rs/typstyle"
 specifiers = ["latest"]
 
 [tools.typstyle."platforms.macos-arm64"]
-checksum = "sha256:b3f7d55bf06f2b190a05ade3357ed62206aef5dabf12d205d158bc2bb203c975"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.2/typstyle-aarch64-apple-darwin"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/632369826"
+checksum = "sha256:a895316b606319bf05764402ea151c179d7de496526c4060594c2c1a5edf1224"
+checksum_source = "mise-versions"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-aarch64-apple-darwin"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380797"
 
 [[tools.uv]]
-version = "0.13.8"
+version = "0.13.12"
 backend = "aqua:astral-sh/uv"
 specifiers = ["latest"]
 
 [tools.uv."platforms.macos-arm64"]
-checksum = "sha256:6b71028a6b904f2ae3340ef52e595512de807d06c0a20eaef2f692581b246558"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.8/uv-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/740313603"
+checksum = "sha256:d905e1a64548255c3ed1235fc933e5f7d0d5b7351d2b458c715d47577fe1412c"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/819508470"
 provenance = "github-attestations"
 
 [[tools.worktrunk]]
-version = "0.81.0"
+version = "0.83.0"
 backend = "packslip:github.com/max-sixty/worktrunk"
 specifiers = ["latest"]
 
 [tools.worktrunk."platforms.macos-arm64"]
-checksum = "sha256:b9c3f2f8071554cf88500466d65d35e18ad5edad5762479a1f14bcddd5ab7882"
-url = "https://github.com/max-sixty/worktrunk/releases/download/v0.81.0/worktrunk-aarch64-apple-darwin.tar.xz"
+checksum = "sha256:5e489089672b553b6277595875ef3479df011755153021c84def90eddaeef7b8"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.83.0/worktrunk-aarch64-apple-darwin.tar.xz"
 signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
 repository_ids = { repository = "1078528927" }
 
@@ -916,7 +914,7 @@ url = "https://github.com/google/yamlfmt/releases/download/v0.21.0/yamlfmt_0.21.
 url_api = "https://api.github.com/repos/google/yamlfmt/releases/assets/336650209"
 
 [[tools.yarn]]
-version = "4.18.1"
+version = "4.19.0"
 backend = "vfox:mise-plugins/vfox-yarn"
 specifiers = ["latest"]
 
@@ -940,11 +938,11 @@ url = "https://builds.zigtools.org/zls-aarch64-macos-0.17.0.tar.xz"
 provenance = "minisign"
 
 [[tools.zoxide]]
-version = "0.10.0"
+version = "0.11.0"
 backend = "aqua:ajeetdsouza/zoxide"
 specifiers = ["latest"]
 
 [tools.zoxide."platforms.macos-arm64"]
-checksum = "sha256:b55ae6f2f5f23d0a6ccb3bd4eeb2af9c7e0a6556e5255c82100e40305129bbb0"
-url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/466316174"
+checksum = "sha256:9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8"
+url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826643712"
