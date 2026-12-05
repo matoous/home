@@ -2,9 +2,9 @@
 
 # @home
 
-</div>
-
 My dotfiles and workstation setup managed with [mise](https://mise.jdx.dev/dotfiles.html).
+
+</div>
 
 ## New Mac
 
@@ -64,7 +64,7 @@ mise -E embedded,beam lock --global --platform macos-arm64 --bump
 - Mise reads `~/.config/mise/config.local.toml` alongside the shared config. Use it for local environment variables, additional dotfile links, or device-specific bootstrap settings.
 - Git reads the optional `~/.config/gitconfig.local`. Configure your identity, signing key, and any URL rewrites there.
 - Mise merges portable defaults from `dotfiles/codex/config.toml`, plugin preferences from `dotfiles/codex/plugins.toml`, and the private work overlay when configured. Run `mise run codex:config` to reapply those settings to the writable `~/.codex/config.toml` (mode `0600`). Edit tracked values in their source files. Keep account credentials, project trust, and machine-local settings out of Git.
-- Helix and Mitos runtime links for source builds belong in the local config directories. pgcli credentials and history stay local as well.
+- Mitos runtime links for source builds belong in the local config directory. pgcli credentials and history stay local as well.
 
 Run `mise run codex:setup` to link shared skills, install missing plugins, apply their preferences, and set up Rex for Codex when the Rex CLI is on PATH. On a new machine, use `codex login` and sign into any connected services you use.
 

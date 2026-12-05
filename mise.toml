@@ -894,9 +894,6 @@ exclude = ["**/*"]
 ] }
 "~/.config/gh-dash" = { source = "gh-dash", mode = "symlink-each" }
 "~/.config/git" = { source = "git", mode = "symlink-each" }
-"~/.config/helix" = { source = "helix", mode = "symlink-each", exclude = [
-  "runtime",
-] }
 "~/.config/mise" = { source = "mise", mode = "symlink-each" }
 "~/.config/mitos" = { source = "mitos", mode = "symlink-each", exclude = [
   "runtime",

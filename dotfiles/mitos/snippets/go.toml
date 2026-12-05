@@ -1,0 +1,494 @@
+[[snippet]]
+name = "single import"
+prefix = "im"
+scope = "go"
+description = "Snippet for import statement"
+body = "import \"${1:package}\""
+
+[[snippet]]
+name = "multiple imports"
+prefix = "ims"
+scope = "go"
+description = "Snippet for a import block"
+body = [
+  "import (",
+  "\t\"${1:package}\"",
+  ")",
+]
+
+[[snippet]]
+name = "single constant"
+prefix = "co"
+scope = "go"
+description = "Snippet for a constant"
+body = "const ${1:name} = ${2:value}"
+
+[[snippet]]
+name = "multiple constants"
+prefix = "cos"
+scope = "go"
+description = "Snippet for a constant block"
+body = [
+  "const (",
+  "\t${1:name} = ${2:value}",
+  ")",
+]
+
+[[snippet]]
+name = "type interface declaration"
+prefix = "tyi"
+scope = "go"
+description = "Snippet for a type interface"
+body = [
+  "type ${1:name} interface {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "type struct declaration"
+prefix = "tys"
+scope = "go"
+description = "Snippet for a struct declaration"
+body = [
+  "type ${1:name} struct {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "package main and main function"
+prefix = "pkgm"
+scope = "go"
+description = "Snippet for main package & function"
+body = [
+  "package main",
+  "",
+  "func main() {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "function declaration"
+prefix = "func"
+scope = "go"
+description = "Snippet for function declaration"
+body = [
+  "func $1($2) $3 {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "variable declaration"
+prefix = "var"
+scope = "go"
+description = "Snippet for a variable"
+body = "var ${1:name} ${2:type}"
+
+[[snippet]]
+name = "switch statement"
+prefix = "switch"
+scope = "go"
+description = "Snippet for switch statement"
+body = [
+  "switch ${1:expression} {",
+  "case ${2:condition}:",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "select statement"
+prefix = "sel"
+scope = "go"
+description = "Snippet for select statement"
+body = [
+  "select {",
+  "case ${1:condition}:",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "case clause"
+prefix = "cs"
+scope = "go"
+description = "Snippet for case clause"
+body = "case ${1:condition}:$0"
+
+[[snippet]]
+name = "for statement"
+prefix = "for"
+scope = "go"
+description = "Snippet for a for loop"
+body = [
+  "for ${1:i} := 0; $1 < ${2:count}; $1${3:++} {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "for range statement"
+prefix = "forr"
+scope = "go"
+description = "Snippet for a for range loop"
+body = [
+  "for ${1:_, }${2:var} := range ${3:var} {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "channel declaration"
+prefix = "ch"
+scope = "go"
+description = "Snippet for a channel"
+body = "chan ${1:type}"
+
+[[snippet]]
+name = "map declaration"
+prefix = "map"
+scope = "go"
+description = "Snippet for a map"
+body = "map[${1:type}]${2:type}"
+
+[[snippet]]
+name = "empty interface"
+prefix = "in"
+scope = "go"
+description = "Snippet for empty interface"
+body = "interface{}"
+
+[[snippet]]
+name = "if statement"
+prefix = "if"
+scope = "go"
+description = "Snippet for if statement"
+body = [
+  "if ${1:condition} {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "else branch"
+prefix = "el"
+scope = "go"
+description = "Snippet for else branch"
+body = [
+  "else {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "if else statement"
+prefix = "ie"
+scope = "go"
+description = "Snippet for if else"
+body = [
+  "if ${1:condition} {",
+  "\t$2",
+  "} else {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "if err != nil"
+prefix = "iferr"
+scope = "go"
+description = "Snippet for if err != nil"
+body = [
+  "if err != nil {",
+  "\t${1:return ${2:nil, }${3:err}}",
+  "}",
+]
+
+[[snippet]]
+name = "fmt.Println"
+prefix = "fp"
+scope = "go"
+description = "Snippet for fmt.Println()"
+body = "fmt.Println(\"$1\")"
+
+[[snippet]]
+name = "fmt.Printf"
+prefix = "ff"
+scope = "go"
+description = "Snippet for fmt.Printf()"
+body = "fmt.Printf(\"$1\", ${2:var})"
+
+[[snippet]]
+name = "log.Println"
+prefix = "lp"
+scope = "go"
+description = "Snippet for log.Println()"
+body = "log.Println(\"$1\")"
+
+[[snippet]]
+name = "log.Printf"
+prefix = "lf"
+scope = "go"
+description = "Snippet for log.Printf()"
+body = "log.Printf(\"$1\", ${2:var})"
+
+[[snippet]]
+name = "log variable content"
+prefix = "lv"
+scope = "go"
+description = "Snippet for log.Printf() with variable content"
+body = "log.Printf(\"${1:var}: %#+v\\\\n\", ${1:var})"
+
+[[snippet]]
+name = "t.Log"
+prefix = "tl"
+scope = "go"
+description = "Snippet for t.Log()"
+body = "t.Log(\"$1\")"
+
+[[snippet]]
+name = "t.Logf"
+prefix = "tlf"
+scope = "go"
+description = "Snippet for t.Logf()"
+body = "t.Logf(\"$1\", ${2:var})"
+
+[[snippet]]
+name = "t.Logf variable content"
+prefix = "tlv"
+scope = "go"
+description = "Snippet for t.Logf() with variable content"
+body = "t.Logf(\"${1:var}: %#+v\\\\n\", ${1:var})"
+
+[[snippet]]
+name = "make(...)"
+prefix = "make"
+scope = "go"
+description = "Snippet for make statement"
+body = "make(${1:type}, ${2:0})"
+
+[[snippet]]
+name = "new(...)"
+prefix = "new"
+scope = "go"
+description = "Snippet for new statement"
+body = "new(${1:type})"
+
+[[snippet]]
+name = "panic(...)"
+prefix = "pn"
+scope = "go"
+description = "Snippet for panic"
+body = "panic(\"$0\")"
+
+[[snippet]]
+name = "http ResponseWriter *Request"
+prefix = "wr"
+scope = "go"
+description = "Snippet for http Response"
+body = "${1:w} http.ResponseWriter, ${2:r} *http.Request"
+
+[[snippet]]
+name = "http.HandleFunc"
+prefix = "hf"
+scope = "go"
+description = "Snippet for http.HandleFunc()"
+body = "${1:http}.HandleFunc(\"${2:/}\", ${3:handler})"
+
+[[snippet]]
+name = "http handler declaration"
+prefix = "hand"
+scope = "go"
+description = "Snippet for http handler declaration"
+body = [
+  "func $1(${2:w} http.ResponseWriter, ${3:r} *http.Request) {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "http.Redirect"
+prefix = "rd"
+scope = "go"
+description = "Snippet for http.Redirect()"
+body = "http.Redirect(${1:w}, ${2:r}, \"${3:/}\", ${4:http.StatusFound})"
+
+[[snippet]]
+name = "http.Error"
+prefix = "herr"
+scope = "go"
+description = "Snippet for http.Error()"
+body = "http.Error(${1:w}, ${2:err}.Error(), ${3:http.StatusInternalServerError})"
+
+[[snippet]]
+name = "http.ListenAndServe"
+prefix = "las"
+scope = "go"
+description = "Snippet for http.ListenAndServe"
+body = "http.ListenAndServe(\"${1::8080}\", ${2:nil})"
+
+[[snippet]]
+name = "http.Serve"
+prefix = "sv"
+scope = "go"
+description = "Snippet for http.Serve"
+body = "http.Serve(\"${1::8080}\", ${2:nil})"
+
+[[snippet]]
+name = "goroutine anonymous function"
+prefix = "go"
+scope = "go"
+description = "Snippet for anonymous goroutine declaration"
+body = [
+  "go func($1) {",
+  "\t$0",
+  "}($2)",
+]
+
+[[snippet]]
+name = "goroutine function"
+prefix = "gf"
+scope = "go"
+description = "Snippet for goroutine declaration"
+body = "go ${1:func}($0)"
+
+[[snippet]]
+name = "defer statement"
+prefix = "df"
+scope = "go"
+description = "Snippet for defer statement"
+body = "defer ${1:func}($0)"
+
+[[snippet]]
+name = "test function"
+prefix = "tf"
+scope = "go"
+description = "Snippet for Test function"
+body = [
+  "func Test$1(t *testing.T) {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "benchmark function"
+prefix = "bf"
+scope = "go"
+description = "Snippet for Benchmark function"
+body = [
+  "func Benchmark$1(b *testing.B) {",
+  "\tfor ${2:i} := 0; ${2:i} < b.N; ${2:i}++ {",
+  "\t\t$0",
+  "\t}",
+  "}",
+]
+
+[[snippet]]
+name = "example function"
+prefix = "ef"
+scope = "go"
+description = "Snippet for Example function"
+body = [
+  "func Example$1() {",
+  "\t$2",
+  "\t//Output:",
+  "\t$3",
+  "}",
+]
+
+[[snippet]]
+name = "table driven test"
+prefix = "tdt"
+scope = "go"
+description = "Snippet for table driven test"
+body = [
+  "func Test$1(t *testing.T) {",
+  "\ttestCases := []struct {",
+  "\t\tdesc\tstring",
+  "\t\t$2",
+  "\t}{",
+  "\t\t{",
+  "\t\t\tdesc: \"$3\",",
+  "\t\t\t$4",
+  "\t\t},",
+  "\t}",
+  "\tfor _, tC := range testCases {",
+  "\t\tt.Run(tC.desc, func(t *testing.T) {",
+  "\t\t\t$0",
+  "\t\t})",
+  "\t}",
+  "}",
+]
+
+[[snippet]]
+name = "init function"
+prefix = "finit"
+scope = "go"
+description = "Snippet for init function"
+body = [
+  "func init() {",
+  "\t$1",
+  "}",
+]
+
+[[snippet]]
+name = "main function"
+prefix = "fmain"
+scope = "go"
+description = "Snippet for main function"
+body = [
+  "func main() {",
+  "\t$1",
+  "}",
+]
+
+[[snippet]]
+name = "method declaration"
+prefix = "meth"
+scope = "go"
+description = "Snippet for method declaration"
+body = [
+  "func (${1:receiver} ${2:type}) ${3:method}($4) $5 {",
+  "\t$0",
+  "}",
+]
+
+[[snippet]]
+name = "hello world web app"
+prefix = "helloweb"
+scope = "go"
+description = "Snippet for sample hello world webapp"
+body = [
+  "package main",
+  "",
+  "import (",
+  "\t\"fmt\"",
+  "\t\"net/http\"",
+  "\t\"time\"",
+  ")",
+  "",
+  "func greet(w http.ResponseWriter, r *http.Request) {",
+  "\tfmt.Fprintf(w, \"Hello World! %s\", time.Now())",
+  "}",
+  "",
+  "func main() {",
+  "\thttp.HandleFunc(\"/\", greet)",
+  "\thttp.ListenAndServe(\":8080\", nil)",
+  "}",
+]
+
+[[snippet]]
+name = "sort implementation"
+prefix = "sort"
+scope = "go"
+description = "Snippet for a custom sort.Sort interface implementation, for a given slice type."
+body = [
+  "type ${1:SortBy} []${2:Type}",
+  "",
+  "func (a $1) Len() int           { return len(a) }",
+  "func (a $1) Swap(i, j int)      { a[i], a[j] = a[j], a[i] }",
+  "func (a $1) Less(i, j int) bool { ${3:return a[i] < a[j]} }",
+]
