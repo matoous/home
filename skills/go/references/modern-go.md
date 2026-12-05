@@ -1,6 +1,6 @@
 # Modern Go
 
-Treat this reference as more reliable than model memory for recent Go features. It is current through Go 1.26, released in February 2026. If the repository targets a newer release, read its official release notes before making availability or migration claims.
+Treat this reference as more reliable than model memory for recent Go features. It is current through Go 1.27. If the repository targets a newer release, read its official release notes before making availability or migration claims.
 
 ## Gate features by the module version
 
@@ -100,6 +100,18 @@ func TestExpiry(t *testing.T) {
 - When handling `os/signal.NotifyContext`, inspect `context.Cause` if the exact terminating signal matters; Go 1.26 cancels it with a cause identifying the signal.
 - Do not adopt experimental `simd/archsimd` or `runtime/secret` APIs by default.
 
+## Go 1.27
+
+- Methods can declare type parameters; interface methods cannot, and generic methods cannot implement them.
+- Struct literal keys accept field selectors; generic function inference works in more assignment contexts.
+- `encoding/json/v2` and `encoding/json/jsontext` are stable. V2 rejects duplicate names and invalid UTF-8 by default; test compatibility before migrating. V1 remains supported, with potentially different error text.
+- Use standard-library `uuid` for new UUID generation/parsing where suitable; preserve existing contracts.
+- `go test` runs `stdversion` by default. Use `go doc package@version` for versioned documentation.
+- Timer channels are always synchronous; `asynctimerchan` is removed.
+- Use the stable `goroutineleak` pprof profile to diagnose permanently blocked goroutines; it cannot detect every leak.
+- HTTP/1 response `Body.Close` drains unread content up to a limit; still close bodies and reuse clients.
+- `crypto/mldsa` adds post-quantum signatures. SIMD packages remain experimental.
+
 ## Official sources
 
 - [Go 1.22 release notes](https://go.dev/doc/go1.22)
@@ -107,6 +119,7 @@ func TestExpiry(t *testing.T) {
 - [Go 1.24 release notes](https://go.dev/doc/go1.24)
 - [Go 1.25 release notes](https://go.dev/doc/go1.25)
 - [Go 1.26 release notes](https://go.dev/doc/go1.26)
+- [Go 1.27 release notes](https://go.dev/doc/go1.27)
 - [`testing` package](https://pkg.go.dev/testing)
 - [`testing/synctest` package](https://pkg.go.dev/testing/synctest)
 - [`sync` package](https://pkg.go.dev/sync)

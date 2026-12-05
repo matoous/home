@@ -7,7 +7,9 @@ description: Write, review, refactor, test, and debug modern idiomatic Go in my 
 
 Follow the repository first, preserve established architecture, naming, dependencies, and command surfaces unless the task explicitly changes them.
 
-Do not trust model memory about recent Go availability. Read [references/modern-go.md](references/modern-go.md) up to date Go reference.
+Read [the Go version reference](references/modern-go.md) before using features or library APIs that depend on the module's Go version.
+
+When gopls MCP is available, use [the workspace tool guide](references/gopls-mcp.md) to trace callers and check edits.
 
 ## Work from the Real Code Path
 
