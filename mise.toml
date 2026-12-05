@@ -841,11 +841,13 @@ run = [
   "codex plugin marketplace add https://github.com/JetBrains/go-modern-guidelines.git",
   "codex plugin marketplace add https://github.com/incident-io/skills.git",
   "codex plugin marketplace add https://github.com/honeycombio/agent-skill.git",
+  "codex plugin marketplace add https://github.com/grafana/skills.git",
   "codex plugin marketplace add https://github.com/miroapp/miro-ai.git",
   '''
 set -eu
 selectors=$(taplo get -f dotfiles/codex/plugins.toml -o json plugins | jq -er 'keys[]')
-installed=$(codex plugin list --json)
+installed=$(codex plugin list --disable remote_plugin --json)
+codex_dir=${CODEX_HOME:-"$HOME/.codex"}
 for plugin in $selectors; do
   if printf '%s\n' "$installed" | jq -e --arg plugin "$plugin" '.installed | any(.pluginId == $plugin)' >/dev/null; then
     continue
@@ -853,6 +855,12 @@ for plugin in $selectors; do
   case "$plugin" in
     *@openai-bundled|*@openai-primary-runtime)
       printf 'Provided by the Codex runtime when available: %s\n' "$plugin"
+      ;;
+    *@openai-curated-remote)
+      # Codex records completed remote installs in the local plugin cache.
+      if [ ! -f "$codex_dir/plugins/cache/openai-curated-remote/${plugin%@*}/.codex-remote-plugin-install.json" ]; then
+        codex plugin add "$plugin"
+      fi
       ;;
     *) codex plugin add "$plugin" ;;
   esac

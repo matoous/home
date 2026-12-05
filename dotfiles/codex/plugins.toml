@@ -14,6 +14,18 @@ enabled = false
 [plugins."miro@miro-ai"]
 enabled = true
 
+[plugins."grafana-core@grafana-skills"]
+enabled = true
+
+[plugins."grafana-cloud@grafana-skills"]
+enabled = true
+
+[plugins."grafana-lgtm@grafana-skills"]
+enabled = true
+
+[plugins."grafana-datasources@grafana-skills"]
+enabled = true
+
 [plugins."browser@openai-bundled"]
 enabled = true
 
