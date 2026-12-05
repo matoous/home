@@ -841,6 +841,7 @@ run = [
   "codex plugin marketplace add https://github.com/JetBrains/go-modern-guidelines.git",
   "codex plugin marketplace add https://github.com/incident-io/skills.git",
   "codex plugin marketplace add https://github.com/honeycombio/agent-skill.git",
+  "codex plugin marketplace add https://github.com/lightdash/claude-plugin.git",
   "codex plugin marketplace add https://github.com/grafana/skills.git",
   "codex plugin marketplace add https://github.com/miroapp/miro-ai.git",
   '''

@@ -14,6 +14,13 @@ enabled = false
 [plugins."miro@miro-ai"]
 enabled = true
 
+[plugins."lightdash@lightdash-dev"]
+enabled = true
+
+# Use the existing workspace-specific Lightdash connection.
+[plugins."lightdash@lightdash-dev".mcp_servers.lightdash]
+enabled = false
+
 [plugins."grafana-core@grafana-skills"]
 enabled = true
 
