@@ -4,13 +4,10 @@
 [plugins."son-of-anton@son-of-anton"]
 enabled = true
 
-[plugins."rex@son-of-anton"]
-enabled = true
-
-[plugins."modern-go-guidelines@goland-codex-marketplace"]
-enabled = true
-
 [plugins."incident-io@incident-io-skills"]
+enabled = true
+
+[plugins."miro@miro-ai"]
 enabled = true
 
 [plugins."browser@openai-bundled"]

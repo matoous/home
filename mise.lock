@@ -84,14 +84,14 @@ specifiers = ["branch:master"]
 crate = "bttf"
 
 [[tools.buf]]
-version = "1.75.0"
+version = "1.76.0"
 backend = "aqua:bufbuild/buf"
 specifiers = ["latest"]
 
 [tools.buf."platforms.macos-arm64"]
-checksum = "sha256:5478531c4645c5b80866e87d76d73f0e8bf5a35644b12c92cbdcc408e7c8b9d3"
-url = "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/bufbuild/buf/releases/assets/664187486"
+checksum = "sha256:07731b0eb0043094255d25ebc984993ad893ce7fd3f6fad6d3a30a3bab9f2c13"
+url = "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/bufbuild/buf/releases/assets/828462367"
 provenance = "minisign"
 
 [[tools.cargo-binstall]]
@@ -176,24 +176,26 @@ backend = "cargo:rumdl"
 specifiers = ["latest"]
 
 [[tools.cloudflared]]
-version = "2026.11.2"
+version = "2026.12.0"
 backend = "aqua:cloudflare/cloudflared"
 specifiers = ["latest"]
 
 [tools.cloudflared."platforms.macos-arm64"]
-checksum = "sha256:f6d58eeec91ad1ec5fd1f7e4a587303772929b2625be5d24068033851c36ff55"
-url = "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-darwin-arm64.tgz"
-url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/783002354"
+checksum = "sha256:898c3fbb9660b56c1badc03e9cb978e9c503c206dc9ce611126da681de726d60"
+checksum_source = "mise-versions"
+url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-arm64.tgz"
+url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/827678870"
 
 [[tools.codex]]
-version = "0.173.0"
+version = "0.174.0"
 backend = "aqua:openai/codex"
 specifiers = ["latest"]
 
 [tools.codex."platforms.macos-arm64"]
-checksum = "sha256:128aac3bc103ec9bceb98245b3354d3feb064291d80ee4895753b9174ef6e13c"
-url = "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/openai/codex/releases/assets/820215274"
+checksum = "sha256:60613f4f92d319ffc3065b8c07bb1339069eaec7b8e29050c69aed1f59224ef5"
+checksum_source = "mise-versions"
+url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/openai/codex/releases/assets/830019825"
 
 [[tools.conftest]]
 version = "0.71.1"
@@ -371,14 +373,14 @@ url = "https://github.com/nametake/golangci-lint-langserver/releases/download/v0
 url_api = "https://api.github.com/repos/nametake/golangci-lint-langserver/releases/assets/360564693"
 
 [[tools.goreleaser]]
-version = "2.20.3"
+version = "2.20.4"
 backend = "aqua:goreleaser/goreleaser"
 specifiers = ["latest"]
 
 [tools.goreleaser."platforms.macos-arm64"]
-checksum = "sha256:e2c896685fcdb3ec255ce30e86ab073d56f3c02eb539061e749e98d9be1fc2b6"
-url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Darwin_all.tar.gz"
-url_api = "https://api.github.com/repos/goreleaser/goreleaser/releases/assets/770449537"
+checksum = "sha256:af253ea50be928a73443895f97474f568a1a1e64ebceb211f2809fb3dfecc8fe"
+url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_Darwin_all.tar.gz"
+url_api = "https://api.github.com/repos/goreleaser/goreleaser/releases/assets/830416435"
 provenance = "github-attestations"
 
 [[tools.gradle]]
@@ -631,8 +633,8 @@ backend = "npm:@astrojs/language-server"
 specifiers = ["latest"]
 
 [[tools."npm:@github/copilot"]]
-version = "1.0.119"
-aube = { path = ".mise/locks/npm-github-copilot/1.0.119", digest = "sha256:f47def42f087d590acfff709d36d834724c5a77d6a716ce6a3440878bb0647da" }
+version = "1.0.120"
+aube = { path = ".mise/locks/npm-github-copilot/1.0.120", digest = "sha256:68660468e196acdb95f79d4d676d1a8606de27427562d0d786fff33cab281bb1" }
 backend = "npm:@github/copilot"
 specifiers = ["latest"]
 
@@ -643,8 +645,8 @@ backend = "npm:bash-language-server"
 specifiers = ["latest"]
 
 [[tools."npm:nx"]]
-version = "24.1.0"
-aube = { path = ".mise/locks/npm-nx/24.1.0", digest = "sha256:33e9006a80cde1a5663538698cdc70be92ff381c05bea834f6ae22a271938f5b" }
+version = "24.1.1"
+aube = { path = ".mise/locks/npm-nx/24.1.1", digest = "sha256:0950fe7409ccb6277c0d74179af6a68e6477c117d551b67bc474747717453494" }
 backend = "npm:nx"
 specifiers = ["latest"]
 

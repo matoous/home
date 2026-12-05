@@ -482,14 +482,15 @@ use_git_credentials = true
 [bootstrap.hooks]
 # Install Ruby before reading custom tap metadata.
 pre-packages = "mise bootstrap packages apply brew:ruby"
-# Seed a local Codex configuration on first use.
+# Create the writable config before Mise applies the merge entries.
 pre-dotfiles = '''
+set -eu
+umask 077
 mkdir -p "$HOME/.codex"
 if [ ! -e "$HOME/.codex/config.toml" ]; then
-  install -m 600 "{{ vars.dotfiles_root }}/dotfiles/codex/config.toml" "$HOME/.codex/config.toml"
+  (set -C; : > "$HOME/.codex/config.toml")
 fi
 '''
-
 [bootstrap.brew.taps]
 "filosottile/musl-cross" = "https://github.com/filosottile/homebrew-musl-cross.git"
 
@@ -776,26 +777,35 @@ fi
 
 "brew:lightdash/lightdash/lightdash" = "latest"
 
-# Install Fish plugins after tools are available.
+# Set up shell and agent integrations after tools are available.
 [tasks.bootstrap]
-run = ["fish -c 'fisher update'"]
+run = ["fish -c 'fisher update'", "mise run rex:setup"]
+
+[tasks."rex:setup"]
+description = "Install the Rex CLI skill and hooks for Codex"
+run = '''
+if command -v rex >/dev/null 2>&1; then
+  rex skill setup --agent codex
+fi
+'''
 
 [tasks."codex:setup"]
-description = "Restore Codex plugins, including the public skill collection"
+description = "Restore Codex plugins and the Rex integration"
 dir = "{{ vars.dotfiles_root }}"
+depends = ["rex:setup"]
 run = "mise run codex:plugins"
 
 [tasks."codex:config"]
-description = "Apply plugin preferences while preserving private Codex configuration"
+description = "Apply tracked Codex settings and the private overlay when present"
 dir = "{{ vars.dotfiles_root }}"
 run = '''
 set -eu
 umask 077
 mkdir -p "$HOME/.codex"
 if [ ! -e "$HOME/.codex/config.toml" ]; then
-  install -m 600 dotfiles/codex/config.toml "$HOME/.codex/config.toml"
+  (set -C; : > "$HOME/.codex/config.toml")
 fi
-mise --no-hooks dot apply '~/.codex/config.toml/plugins' '~/.codex/config.toml'
+mise --no-hooks dot apply '~/.codex/config.toml/defaults' '~/.codex/config.toml/plugins' '~/.codex/config.toml/work' '~/.codex/config.toml'
 '''
 
 [tasks."codex:plugins"]
@@ -812,6 +822,7 @@ fi
 ''',
   "codex plugin marketplace add https://github.com/JetBrains/go-modern-guidelines.git",
   "codex plugin marketplace add https://github.com/incident-io/skills.git",
+  "codex plugin marketplace add https://github.com/miroapp/miro-ai.git",
   '''
 set -eu
 selectors=$(taplo get -f dotfiles/codex/plugins.toml -o json plugins | jq -er 'keys[]')
@@ -846,6 +857,7 @@ exclude = ["**/*"]
   "config.toml",
   "plugins.toml",
 ] }
+"~/.codex/config.toml/defaults" = { source = "codex/config.toml", merge = true }
 "~/.codex/config.toml/plugins" = { source = "codex/plugins.toml", merge = true }
 "~/.config/pgcli" = { source = "pgcli", mode = "symlink-each" }
 "~/.config/fish" = { source = "fish", mode = "symlink-each" }

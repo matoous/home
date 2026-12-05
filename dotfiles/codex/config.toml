@@ -1,9 +1,9 @@
 # Portable Codex preferences. Keep credentials and project trust local.
-"model" = "gpt-6.1-sol"
-"model_reasoning_effort" = "high"
+"model" = "gpt-6.2-sol"
+"model_reasoning_effort" = "low"
 "check_for_update_on_startup" = false
 "web_search" = "cached"
-"project_root_markers" = [".git", ".hg", ".sl", ".helix"]
+"project_root_markers" = [".git", ".hg", ".sl", ".mitos"]
 "approvals_reviewer" = "auto_review"
 "service_tier" = "default"
 "cli_auth_credentials_store" = "keyring"
@@ -12,64 +12,17 @@
 "enabled" = false
 
 ["features"]
-"apps" = true
-"multi_agent" = true
-"runtime_metrics" = false
 "shell_snapshot" = false
-"shell_tool" = true
 "memories" = true
-"workspace_dependencies" = true
 "prevent_idle_sleep" = true
 "daemon_auto_start" = false
 
 ["feedback"]
 "enabled" = false
 
-["plugins"]
-
-["plugins"."github@openai-curated"]
-"enabled" = true
-
-["plugins"."documents@openai-primary-runtime"]
-"enabled" = true
-
-["plugins"."pdf@openai-primary-runtime"]
-"enabled" = true
-
-["plugins"."spreadsheets@openai-primary-runtime"]
-"enabled" = true
-
-["plugins"."presentations@openai-primary-runtime"]
-"enabled" = true
-
-["plugins"."template-creator@openai-primary-runtime"]
-"enabled" = true
-
-["plugins"."visualize@openai-bundled"]
-"enabled" = true
-
-["plugins"."browser@openai-bundled"]
-"enabled" = true
-
-["plugins"."incident-io@incident-io-skills"]
-enabled = true
-
-["plugins"."codex-app-tools@openai-bundled"]
-enabled = true
-
-["plugins"."unified-computer-use@openai-bundled"]
-enabled = false
-
-["plugins"."computer-use@openai-bundled"]
-enabled = false
-
-["plugins"."code-review@openai-bundled"]
-enabled = true
-
-["plugins"."modern-go-guidelines@goland-codex-marketplace"]
-enabled = true
-
 ["tui"]
+"collapse_turn_details" = true
+"resume_cwd" = "session"
 "status_line" = [
   "git-branch",
   "pull-request-number",
@@ -78,14 +31,10 @@ enabled = true
   "estimated-thread-cost",
 ]
 "pet" = "disabled"
-"screen_reader_detection_done" = true
 "session_picker_view" = "dense"
 "notifications" = ["agent-turn-complete", "approval-requested"]
 "notification_method" = "auto"
 "notification_condition" = "unfocused"
-
-["tui".model_availability_nux]
-"gpt-6.1-sol" = 4
 
 ["tui".presets.1]
 label = "Rebase, address review, push"
@@ -155,30 +104,25 @@ url = "https://api.githubcopilot.com/mcp/"
 # Set http_headers.Authorization to "Bearer <token>" in the private local config.
 
 ["mcp_servers"."honeycomb"]
-enabled = true
 url = "https://mcp.eu1.honeycomb.io/mcp"
 
 ["mcp_servers"."honeycomb".tools.run_query]
 approval_mode = "approve"
 
 ["mcp_servers"."cloudflare"]
-enabled = true
 url = "https://mcp.cloudflare.com/mcp"
-
-["mcp_servers"."computer-use"]
-command = "./Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
-args = ["mcp"]
-enabled = true
 
 ["mcp_servers"."notion"]
 url = "https://mcp.notion.com/mcp"
 
 ["mcp_servers"."figma"]
-enabled = true
 url = "https://mcp.figma.com/mcp"
 
 ["mcp_servers"."openai_developer_docs"]
 url = "https://developers.openai.com/mcp"
+
+["mcp_servers"."superlogical"]
+url = "https://www.superlogical.com/rex/community-mcp"
 
 ["mcp_servers".atlassian]
 url = "https://mcp.atlassian.com/v2/mcp"

@@ -63,10 +63,12 @@ mise -E embedded,beam lock --global --platform macos-arm64 --bump
 
 - Mise reads `~/.config/mise/config.local.toml` alongside the shared config. Use it for local environment variables, additional dotfile links, or device-specific bootstrap settings.
 - Git reads the optional `~/.config/gitconfig.local`. Configure your identity, signing key, and any URL rewrites there.
-- On first setup, the Codex template seeds a local `~/.codex/config.toml` with mode `0600`. Mise merges the shared plugin preferences into that file. Configure accounts, credentials, and additional MCP servers locally.
+- Mise merges portable defaults from `dotfiles/codex/config.toml`, plugin preferences from `dotfiles/codex/plugins.toml`, and the private work overlay when configured. Run `mise run codex:config` to reapply those settings to the writable `~/.codex/config.toml` (mode `0600`). Edit tracked values in their source files. Keep account credentials, project trust, and machine-local settings out of Git.
 - Helix and Mitos runtime links for source builds belong in the local config directories. pgcli credentials and history stay local as well.
 
-Run `mise run codex:setup` to install missing plugins and apply their preferences. On a new machine, use `codex login` and sign into any connected services you use. The [son-of-anton](https://github.com/matoous/son-of-anton) marketplace supplies the shared skills and Rex plugin.
+Run `mise run codex:setup` to install missing plugins, apply their preferences, and set up Rex for Codex when the Rex CLI is on PATH. The [son-of-anton](https://github.com/matoous/son-of-anton) marketplace supplies the shared skills. On a new machine, use `codex login` and sign into any connected services you use.
+
+Bootstrap also runs `mise run rex:setup`, which installs the skill and hooks using the Rex CLI. If you install Rex later, run that task once. The Rex Community MCP is configured in the shared Codex defaults and has its own sign-in.
 
 The Rex config provides `rex do dev`, `rex do ask`, `rex do diff`, and `rex do test`. Mitos also uses the Rex `ask` action for `:ask` in a Rex terminal. After editing either config, reload it with `rex config reload` or Mitos's `:config-reload`.
 
