@@ -75,7 +75,7 @@ Inventory local branches and worktrees against current remote refs and GitHub PR
 ["tui".presets.7]
 label = "Merge dependency updates"
 input = """
-Review open pull-requests from dependabot. Adopt new features where appropriate, address breaking changes, and otherwise adjust code for the dependency bump where needed and push into the open PR from dependabot. Merge those that are safe to be merged and flag those that need further human input.
+Review open pull-requests from dependabot. Adopt new features where appropriate, address breaking changes, and otherwise adjust code for the dependency bump where needed and push into the open PR from dependabot. Merge those that are safe to be merged and leave those that were changed or need further human input. Use subworkers to parallelize the work.
 """
 
 ["mcp_servers"]
