@@ -356,6 +356,10 @@ ln -sfn cursor-agent bin/agent
 # https://openai.com/codex/
 "codex" = "latest"
 
+# Google Antigravity CLI.
+# https://antigravity.google/product/antigravity-cli/
+"agy" = "latest"
+
 # Clean up stale Git branches.
 # https://github.com/armgabrielyan/deadbranch
 "cargo:deadbranch" = "latest"
@@ -423,6 +427,10 @@ ln -sfn cursor-agent bin/agent
 # Bash language server.
 # https://github.com/bash-lsp/bash-language-server
 "npm:bash-language-server" = "latest"
+
+# Cloudflare CLI.
+# https://developers.cloudflare.com/cf/
+"npm:cf" = "latest"
 
 # Monorepo build and task runner.
 # https://nx.dev
