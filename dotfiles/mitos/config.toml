@@ -5,6 +5,7 @@ light = "warm-burnout-light"
 [editor]
 icons = true
 continue-comments = true
+restore-session = true
 
 # [editor.format]
 # on-type = true

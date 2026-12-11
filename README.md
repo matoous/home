@@ -72,6 +72,14 @@ The shared skills live in [skills/](skills/). Bootstrap and `mise run skills` li
 
 Bootstrap also runs `mise run rex:setup`, which installs the skill and hooks using the Rex CLI. If you install Rex later, run that task once. The Rex Community MCP is configured in the shared Codex defaults and has its own sign-in.
 
-The Rex config provides `rex do dev`, `rex do ask`, `rex do diff`, and `rex do test`. Mitos also uses the Rex `ask` action for `:ask` in a Rex terminal. After editing either config, reload it with `rex config reload` or Mitos's `:config-reload`.
+The Rex config provides `rex do dev`, `rex do ask`, `rex do diff`, `rex do test`, and `rex do run`. Mitos also uses the Rex `ask` action for `:ask` in a Rex terminal. After editing either config, reload it with `rex config reload` or Mitos's `:config-reload`.
+
+**Open Codex Session…** (`rex do open_codex_session`) lists saved sessions for the current pane’s directory in Rex’s command palette. Filter the list or choose **Search messages…** to search their transcripts. Selecting a result opens and focuses a Codex tab.
+
+With Rex Server 1.0 or newer, use **Open Project…** to open a directory from zoxide in the Dev layout. **Open Worktree…** lists the Git worktrees for the current and recent repositories. Both reuse the Dev session for the selected directory when it is open.
+
+**Toggle Scratch Terminal** hides or restores a floating Fish shell for the current Rex session. **Open Output in Mitos** opens the focused pane’s scrollback as an unsaved buffer.
+
+**Run…** looks from the pane’s directory up to the Git root for npm scripts, named targets in the main Makefile, Just recipes, and runnable files in those directories and their `bin/` and `scripts/` folders. **Run Tests…** filters the list to test commands. Both let you enter a Fish command and keep the output in a split.
 
 To set up Rex themes, run **Import Warm Burnout Dark** or **Import Warm Burnout Light** from the command palette. Both actions use the Ghostty palettes linked by mise.
