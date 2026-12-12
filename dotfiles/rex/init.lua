@@ -1,5 +1,10 @@
 -- Global Rex configuration, managed by the dotfiles repository.
 
+-- Reopen Mitos with its files and splits when the Rex server restarts.
+rex.set("resume.trust.mitos", {
+  command = { "ms", "--resume-session", rex.match.uuid },
+})
+
 for _, appearance in ipairs({ "Dark", "Light" }) do
   local variant = appearance:lower()
   rex.action{
