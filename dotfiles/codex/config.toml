@@ -127,6 +127,9 @@ url = "https://mcp.figma.com/mcp"
 ["mcp_servers"."openai_developer_docs"]
 url = "https://developers.openai.com/mcp"
 
+["mcp_servers"."mdn"]
+url = "https://mcp.mdn.mozilla.net/"
+
 ["mcp_servers"."superlogical"]
 url = "https://www.superlogical.com/rex/community-mcp"
 
